@@ -21,7 +21,7 @@ overrides:
   textlint>glob: ^14.0.9
 
 patchedDependencies:
-  cheerio-select@2.1.0: 7fd65aa03caabce0a878b517740b73c66944e05a706a3b0c05f9510d42160d87
+  cheerio-select@2.1.0: a974f225608558d6dabe6ccd7e0cec891184e59e47a78b06293af2468c0d9ff5
 
 importers:
 
@@ -3397,7 +3397,7 @@ snapshots:
     dependencies:
       emoji-regex: 10.6.0
 
-  cheerio-select@2.1.0(patch_hash=7fd65aa03caabce0a878b517740b73c66944e05a706a3b0c05f9510d42160d87):
+  cheerio-select@2.1.0(patch_hash=a974f225608558d6dabe6ccd7e0cec891184e59e47a78b06293af2468c0d9ff5):
     dependencies:
       boolbase: 2.0.0
       css-select: 7.0.0
@@ -3408,7 +3408,7 @@ snapshots:
 
   cheerio@1.2.0:
     dependencies:
-      cheerio-select: 2.1.0(patch_hash=7fd65aa03caabce0a878b517740b73c66944e05a706a3b0c05f9510d42160d87)
+      cheerio-select: 2.1.0(patch_hash=a974f225608558d6dabe6ccd7e0cec891184e59e47a78b06293af2468c0d9ff5)
       dom-serializer: 3.2.0
       domhandler: 6.0.1
       domutils: 4.1.2
