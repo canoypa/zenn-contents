@@ -15,5 +15,7 @@ overrides:
   cheerio-select>domelementtype: ^3.0.0
   cheerio-select>domhandler: ^6.0.1
   cheerio-select>domutils: ^4.1.0
+  # TODO: textlint を 16.2.5 以上に上げたら外す（glob 14 を使うようになる）
+  textlint>glob: ^14.0.9
 patchedDependencies:
   cheerio-select@2.1.0: patches/cheerio-select@2.1.0.patch
